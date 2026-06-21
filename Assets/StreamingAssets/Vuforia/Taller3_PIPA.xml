@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<QCARConfig>
+  <Tracking>
+    <ImageTarget name="carta_abra_5" size="0.200000 0.279894" />
+    <ImageTarget name="carta_froakie_6" size="0.200000 0.282857" />
+    <ImageTarget name="carta_froakie_3" size="0.200000 0.276923" />
+    <ImageTarget name="carta_froakie_1" size="0.200000 0.278164" />
+    <ImageTarget name="carta_abra_3" size="0.200000 0.279232" />
+  </Tracking>
+</QCARConfig>
